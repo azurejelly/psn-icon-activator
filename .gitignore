@@ -1,0 +1,9 @@
+build/
+*.elf
+*.so
+
+Thumbs.db
+desktop.ini
+.DS_Store
+._*
+.directory
