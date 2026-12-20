@@ -7,7 +7,7 @@ A PS5 ELF payload that allows you to toggle the PS Plus, Welcome and Discover ic
 
 ## Usage
 
-Download the ELF from the [releases page](https://github.com/azurejelly/psn-icon-activator), then install it onto Payload Manager or send it using elfldr. Once the payload is done doing its job, it will exit.
+Download the ELF from the [releases page](https://github.com/azurejelly/psn-icon-activator/releases), then install it onto Payload Manager or send it using elfldr. Once the payload is done doing its job, it will exit.
 
 > [!TIP]
 > You might need to open and close Settings or log out and back in for changes to apply.
