@@ -1,16 +1,18 @@
 # PSN Icon Activator
 
-A PS5 ELF payload that allows you to toggle the PS Plus, Welcome and Discover icons in your PS5 home screen, quick and without any web servers.
+A PS5 ELF payload that allows you to toggle the PS Plus, Welcome and Discover icons in your PS5 home screen, quickly and without any web servers in the process (unlike a certain other vibecoded payload).
 
 > [!CAUTION]
-> This payload requires firmware 10.00 or higher and has only been tested on 13.40, so use it at your own risk!
+> This payload requires firmware version 10.00 or higher and has only been tested on 13.40, so use it at your own risk!
 
 ## Usage
 
-Download the ELF from the [releases page](https://github.com/azurejelly/psn-icon-activator/releases), then install it onto Payload Manager or send it using elfldr. Once the payload is done doing its job, it will exit.
+Download the ELF from the [releases page](https://github.com/azurejelly/psn-icon-activator/releases), then install it onto Payload Manager or send it using elfldr. Once the payload is done doing its job, it will exit silently.
 
 > [!TIP]
-> You might need to open and close Settings or log out and back in for changes to apply.
+> You might need to open and close System Settings or log out and back in for changes to apply.
+
+https://github.com/user-attachments/assets/b56f0e4f-03d5-49f9-bfae-cdcad7761701
 
 ## Settings
 
