@@ -8,17 +8,7 @@
 
 static void update_icon(const int debug, const icon_t *icon) {
     char err[512] = {0};
-    int enabled = icon->enabled;
-
-    // TODO: move this to init_cfg/handle_cfg
-    if (enabled > 1) {
-        enabled = 1;
-    } else if (enabled < 0) {
-        enabled = 0;
-    }
-
-    //int set_title_visible(char *title_id, int visible, char *err, size_t err_size) {vv
-    int result = db_set_title_visibility(icon->title, enabled, err, sizeof(err));
+    int result = db_set_title_visibility(icon->title, icon->enabled, err, sizeof(err));
 
     if (!debug) {
         return;
@@ -27,7 +17,7 @@ static void update_icon(const int debug, const icon_t *icon) {
     if (result != 0) {
         notifyf("psn-icon-activator: didn't update visibility for %s - %s", icon->title, err);
     } else {
-        notifyf("psn-icon-activator: set %s visibility to %d", icon->title, enabled);
+        notifyf("psn-icon-activator: set %s visibility to %d", icon->title, icon->enabled);
     }
 }
 
