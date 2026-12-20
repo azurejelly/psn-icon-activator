@@ -3,7 +3,7 @@
 A PS5 ELF payload that allows you to toggle the PS Plus, Welcome and Discover icons in your PS5 home screen, quick and without any web servers.
 
 > [!CAUTION]
-> This payload requires **firmware 10.00+** and has only been tested on 13.40 for now. Use it at your own risk!
+> This payload requires firmware 10.00 or higher and has only been tested on 13.40, so use it at your own risk!
 
 ## Usage
 
@@ -58,4 +58,4 @@ You will find the ELF file under the `build/` folder.
 
 ## Credits
 
-- [WelcomeHubActivator](https://github.com/ghost1372/WelcomeHubActivator)
+- [WelcomeHubActivator](https://github.com/ghost1372/WelcomeHubActivator), for making me do this out of spite
